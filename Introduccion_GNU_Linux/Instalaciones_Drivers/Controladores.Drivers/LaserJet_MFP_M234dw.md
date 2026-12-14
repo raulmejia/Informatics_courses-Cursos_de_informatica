@@ -9,7 +9,7 @@ For your MFP model, after configuring the printer, you usually need to run "$ su
 
 
 Suscess:
-After installing Cups, with the usb cabel=
-hp-setup
-lpadmin -d HP_LaserJet_MFP_M232-M237
-lp -d HP_LaserJet_MFP_M232-M237 /usr/share/cups/data/testprint
+After installing Cups, with the usb cabel=   
+hp-setup    
+lpadmin -d HP_LaserJet_MFP_M232-M237   
+lp -d HP_LaserJet_MFP_M232-M237 /usr/share/cups/data/testprint    
